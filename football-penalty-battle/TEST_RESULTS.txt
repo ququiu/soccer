@@ -1,0 +1,13 @@
+=== 足球·点球大战 冒烟测试 ===
+PASS  源码可编译
+pygame 2.6.1 (SDL 2.28.4, Python 3.13.14)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+PASS  模块加载与球队数据
+PASS  菜单双模式渲染
+PASS  点球 10 个状态冒烟
+PASS  内嵌足球源码加载
+PASS  红黄 AI 参数对称
+PASS  无缺失全局引用
+----------------------------------------
+结果: 7 passed, 0 failed
+ALL TESTS PASSED
